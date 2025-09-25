@@ -1,0 +1,24 @@
+# ================================================================================================
+# TITLE : Tmux Aliases
+# ABOUT : Commonly used tmux command shortcuts
+# ================================================================================================
+
+# --- Start / attach / new session ---
+alias ta='tmux attach || tmux new'          # attach if session exists, else new
+alias tn='tmux new -s'                      # create new session with name: tn mysession
+alias tl='tmux ls'                          # list sessions
+
+# --- Kill / detach ---
+alias tk='tmux kill-session -t'             # tk mysession → kill session
+alias td='tmux detach'                      # detach from current session
+
+# --- Windows / panes ---
+alias tw='tmux list-windows'                # list windows
+alias tp='tmux list-panes'                  # list panes
+alias tsplitv='tmux split-window -h'        # split vertical
+alias tsplith='tmux split-window -v'        # split horizontal
+alias tnext='tmux next-window'              # next window
+alias tprev='tmux previous-window'          # previous window
+
+# --- Reload config ---
+alias treload='tmux source-file ~/.config/tmux/tmux.conf && tmux display-message "󰑓 Config reloaded"'

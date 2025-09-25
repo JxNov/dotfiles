@@ -1,0 +1,6 @@
+# ================================================================================================
+# TITLE : Dotfiles Alias
+# ABOUT : Alias for managing dotfiles with git
+# ================================================================================================
+
+alias dotfiles='git --git-dir=$HOME/.dotfiles --work-tree=$HOME'

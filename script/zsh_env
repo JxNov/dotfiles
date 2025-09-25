@@ -1,0 +1,24 @@
+#!/bin/bash
+
+ZSHENV_FILE="$HOME/.zshenv"
+
+if ! grep -Fxq 'export ZDOTDIR="$XDG_CONFIG_HOME/zsh/"' "$ZSHENV_FILE"; then
+    echo "Adding Zsh XDG config snippet to $ZSHENV_FILE"
+    cat <<'EOF' >> "$ZSHENV_FILE"
+
+# >>> zsh-xdg >>>
+if [[ -z "$XDG_CONFIG_HOME" ]]; then
+    export XDG_CONFIG_HOME="$HOME/.config"
+fi
+
+if [[ -d "$XDG_CONFIG_HOME/zsh" ]]; then
+    export ZDOTDIR="$XDG_CONFIG_HOME/zsh"
+fi
+# <<< zsh-xdg <<<
+EOF
+else
+    echo "Zsh XDG config snippet already exists in $ZSHENV_FILE"
+fi
+
+echo "Done setting up zsh environment."
+echo "Please restart your terminal or run 'source $ZSHENV_FILE' to apply changes."

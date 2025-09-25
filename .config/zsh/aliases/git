@@ -1,0 +1,56 @@
+# ================================================================================================
+# TITLE : Git Aliases
+# ABOUT : Commonly used git command shortcuts
+# ================================================================================================
+
+# --- Status & Log ---
+alias gst='git status'                                      # git status
+alias gdf='git diff'                                        # git diff
+alias glg='git log --oneline --graph --all --decorate'      # pretty log
+alias glog='git log --stat'                                 # log with stats
+alias glast='git log -1 HEAD'                               # last commit
+alias gwho='git shortlog -sn'                               # who contributed what
+alias gsta='git stash list'                                 # list stashes
+
+# --- Branch ---
+alias gbr='git branch'                                      # list branches
+alias gco='git checkout'                                    # checkout branch
+alias gcmaster='git checkout master'                        # checkout master
+alias gmain='git checkout main'                             # checkout main
+alias gnewb='git checkout -b'                               # create & checkout new branch
+alias gdelb='git branch -d'                                 # delete branch
+
+# --- Commit ---
+alias gcm='git commit -m'                                   # commit with message
+alias gamend='git commit --amend --no-edit'                 # amend last commit without changing message
+alias gundo='git reset --soft HEAD~1'                       # undo last commit but keep changes staged
+alias gunstage='git reset HEAD --'                          # unstage all files
+alias gadd='git add'                                        # stage files
+
+# --- Rollback ---
+alias gcofile='git restore'                                 # discard changes in working directory       
+alias greset='git reset --hard HEAD'                        # discard all local changes
+alias gclean='git clean -fd'                                # remove untracked files and directories
+
+# --- Pull & Push ---
+alias gpl='git pull'                                        # git pull
+alias gpu='git push'                                        # git push
+alias gpf='git push --force'                                # git push force
+alias gsync='git pull --rebase && git push'                 # pull with rebase and push
+
+# --- Merge & Rebase ---
+alias gmg='git merge'                                       # merge branch
+alias greb='git rebase'                                     # rebase branch
+alias gsta='git stash'                                      # stash changes
+alias gstaap='git stash apply'                              # apply stashed changes
+
+# --- Tag ---
+alias gtag='git tag'                                        # list tags
+alias gtagc='git tag -a'                                    # create annotated tag
+
+# --- Others / helpers ---
+alias gclean='git clean -fd'                                # remove untracked files and directories
+alias gpr='git remote -v'                                   # list remotes
+alias gfetch='git fetch --all --prune'                      # fetch all remotes and prune
+alias gcp='git cherry-pick'                                 # cherry-pick commit
+alias grev='git revert'                                     # revert commit

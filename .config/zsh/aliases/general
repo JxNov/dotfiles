@@ -1,0 +1,16 @@
+# ================================================================================================
+# TITLE : General Aliases
+# ABOUT : Commonly used command shortcuts
+# ================================================================================================
+
+alias grep="grep --color=auto"                                              # always use color
+alias diff="diff --color=auto"                                              # always use color
+alias rm="rm -ri"                                                           # interactive remove
+alias mv="mv -i"                                                            # interactive move
+alias vim="nvim"                                                            # use nvim instead of vim
+alias ls="ls -l --color=auto"                                               # detailed list
+alias lsa="ls -lah --color=auto"                                             # detailed list with human-readable sizes and color
+alias df='df -h'                                                            # human-readable disk usage
+alias free='free -m'                                                        # memory usage in MB
+alias kchrome="ps -e | rg chrom | awk '{print $1}' | xargs kill -9"         # kill all chrome processes
+alias cls="clear"                                                           # clear terminal
