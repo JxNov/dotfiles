@@ -1,3 +1,12 @@
+-- ================================================================================================
+-- TITLE : nvim-dap-ui
+-- ABOUT : A UI for nvim-dap
+-- LINKS :
+--   > github                             : https://github.com/rcarriga/nvim-dap-ui
+--   > nvim-nio (dep)                     : https://github.com/nvim-neotest/nvim-nio
+--   > nvim-dap (dep)                     : https://github.com/mfussenegger/nvim-dap
+-- ================================================================================================
+
 return {
 	"rcarriga/nvim-dap-ui",
 	dependencies = {
