@@ -2,7 +2,7 @@
 
 ## Overview
 
-- neovim ([submodule](https://github.com/JxNov/nvim))
+- neovim
 - tmux
 - zsh
 
@@ -26,15 +26,7 @@
 
 ### Installation
 
-The Neovim configuration is managed as a git submodule. After setting up the dotfiles (see Setup section below), the nvim config will be automatically cloned to `~/.config/nvim`.
-
-To update the Neovim configuration to the latest version:
-
-```bash
-dotfiles submodule update --remote .config/nvim
-dotfiles add .config/nvim
-dotfiles commit -m "Update nvim submodule"
-```
+The Neovim configuration is included directly in this dotfiles repository. After setting up the dotfiles (see Setup section below), the nvim config will be automatically available at `~/.config/nvim`.
 
 ## Setup
 
@@ -66,9 +58,7 @@ dotfiles config status.showUntrackedFiles no # don't track files noting $HOME wo
 dotfiles checkout # populates dotfiles to their respective locations
 ```
 
-```bash
-dotfiles submodule update --init --remote # initializes and clones the submodule nvim from main branch
-```
+
 
 3. Setup Zsh environment (optional)
 
