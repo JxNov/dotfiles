@@ -77,14 +77,24 @@ return {
     local opts = { noremap = true, silent = true, desc = 'Go to Buffer' }
     -- vim.keymap.set("n", "<Tab>", "<Cmd>BufferLineCycleNext<CR>", {})
     -- vim.keymap.set("n", "<S-Tab>", "<Cmd>BufferLineCyclePrev<CR>", {})
-    -- vim.keymap.set('n', '<leader>1', "<cmd>lua require('bufferline').go_to_buffer(1)<CR>", opts)
-    -- vim.keymap.set('n', '<leader>2', "<cmd>lua require('bufferline').go_to_buffer(2)<CR>", opts)
-    -- vim.keymap.set('n', '<leader>3', "<cmd>lua require('bufferline').go_to_buffer(3)<CR>", opts)
-    -- vim.keymap.set('n', '<leader>4', "<cmd>lua require('bufferline').go_to_buffer(4)<CR>", opts)
-    -- vim.keymap.set('n', '<leader>5', "<cmd>lua require('bufferline').go_to_buffer(5)<CR>", opts)
-    -- vim.keymap.set('n', '<leader>6', "<cmd>lua require('bufferline').go_to_buffer(6)<CR>", opts)
-    -- vim.keymap.set('n', '<leader>7', "<cmd>lua require('bufferline').go_to_buffer(7)<CR>", opts)
-    -- vim.keymap.set('n', '<leader>8', "<cmd>lua require('bufferline').go_to_buffer(8)<CR>", opts)
-    -- vim.keymap.set('n', '<leader>9', "<cmd>lua require('bufferline').go_to_buffer(9)<CR>", opts)
+    vim.keymap.set('n', '<leader>b1', "<cmd>lua require('bufferline').go_to_buffer(1)<CR>", opts)
+    vim.keymap.set('n', '<leader>b2', "<cmd>lua require('bufferline').go_to_buffer(2)<CR>", opts)
+    vim.keymap.set('n', '<leader>b3', "<cmd>lua require('bufferline').go_to_buffer(3)<CR>", opts)
+    vim.keymap.set('n', '<leader>b4', "<cmd>lua require('bufferline').go_to_buffer(4)<CR>", opts)
+    vim.keymap.set('n', '<leader>b5', "<cmd>lua require('bufferline').go_to_buffer(5)<CR>", opts)
+    vim.keymap.set('n', '<leader>b6', "<cmd>lua require('bufferline').go_to_buffer(6)<CR>", opts)
+    vim.keymap.set('n', '<leader>b7', "<cmd>lua require('bufferline').go_to_buffer(7)<CR>", opts)
+    vim.keymap.set('n', '<leader>b8', "<cmd>lua require('bufferline').go_to_buffer(8)<CR>", opts)
+    vim.keymap.set('n', '<leader>b9', "<cmd>lua require('bufferline').go_to_buffer(9)<CR>", opts)
+
+    -- Close current buffer
+    vim.keymap.set('n', '<leader>bd', '<cmd>Bdelete<CR>', { noremap = true, silent = true, desc = 'Close current buffer' })
+
+    -- Close all buffers except current
+    vim.keymap.set('n', '<leader>bo', '<cmd>BufferLineCloseOthers<CR>', { noremap = true, silent = true, desc = 'Close other buffers' })
+
+    -- Close buffers to the right / left
+    vim.keymap.set('n', '<leader>br', '<cmd>BufferLineCloseRight<CR>', { noremap = true, silent = true, desc = 'Close buffers to the right' })
+    vim.keymap.set('n', '<leader>bl', '<cmd>BufferLineCloseLeft<CR>', { noremap = true, silent = true, desc = 'Close buffers to the left' })
   end,
 }
