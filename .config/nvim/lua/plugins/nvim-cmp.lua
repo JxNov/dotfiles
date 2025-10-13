@@ -12,6 +12,7 @@
 --   > cmp-path (dep)                     : https://github.com/hrsh7th/cmp-path
 --   > cmp-nvim-lsp-signature-help (dep)  : https://github.com/hrsh7th/cmp-nvim-lsp-signature-help
 --   > cmp-cmdline (dep)                  : https://github.com/hrsh7th/cmp-cmdline
+--   > copilot-cmp (dep)                  : https://github.com/zbirenbaum/copilot-cmp
 -- ================================================================================================
 
 return {
@@ -26,6 +27,7 @@ return {
 		"hrsh7th/cmp-path", -- nvim-cmp source for filesystem paths
 		"hrsh7th/cmp-nvim-lsp-signature-help", -- function signatures
 		"hrsh7th/cmp-cmdline", -- Command-line completion
+		"zbirenbaum/copilot-cmp", -- Copilot source for nvim-cmp
 	},
 	config = function()
 		local lspkind = require("lspkind")
@@ -46,6 +48,7 @@ return {
 					-- before = require("tailwind-tools.cmp").lspkind_format,
 					mode = "symbol_text",
 					menu = {
+						copilot = "",
 						luasnip = "",
 						buffer = "",
 						path = "",
@@ -65,6 +68,7 @@ return {
 			}),
 
 			sources = {
+				{ name = "copilot" },
 				{ name = "luasnip" },
 				{ name = "nvim_lsp" },
 				{ name = "buffer" },
