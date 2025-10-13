@@ -43,7 +43,7 @@ return {
 
 			formatting = {
 				format = lspkind.cmp_format({
-					before = require("tailwind-tools.cmp").lspkind_format,
+					-- before = require("tailwind-tools.cmp").lspkind_format,
 					mode = "symbol_text",
 					menu = {
 						luasnip = "",
