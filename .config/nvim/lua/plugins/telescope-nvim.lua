@@ -20,14 +20,14 @@ return {
 	config = function()
 		require("telescope").setup({
 			defaults = {
-				layout_strategy = "flex",
+				layout_strategy = "horizontal",
 				layout_config = {
 					horizontal = {
 						width = 0.8,
 						height = 0.8,
 						preview_width = 0.65,
 					},
-					prompt_position = "top",
+					prompt_position = "bottom",
 				},
 				prompt_prefix = " ",
 				selection_caret = "➤ ",
